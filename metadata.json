@@ -1,0 +1,6 @@
+{
+  "name": "Feirão de Celulares CASE TECH",
+  "description": "Entre no Grupo VIP do Feirão CASE TECH e receba ofertas e informações primeiro. Samsung e Motorola a partir de R$299 e iPhone a partir de R$499. Consulte modelos disponíveis na loja.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
